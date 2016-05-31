@@ -23,7 +23,8 @@ Set within a Cartesian coordinate system, line charts are one of the most common
 
 A 2.2 Multiset Line Chart
 
-A 2.4 Sparklines# Python Implementation Pattern
+A 2.4 Sparklines
+# Python Implementation Pattern
 
 implementacion del patron en Python
 
@@ -110,6 +111,7 @@ if __name__ == '__main__':
 'PYQT_VERSION'):
         QtGui.QApplication.instance().exec_()
 ~~~~~~~~~~~~~
+
 
 
 R Implementation Pattern
