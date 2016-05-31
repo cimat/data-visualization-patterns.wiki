@@ -30,6 +30,7 @@ Especially in connection to computers, tree structures are a somewhat ubiquitous
 
 * A 5.2 Thread Arcs
 * A 6.2 Tree Map 
+
 # PYTHON IMPLEMENTATION 
 
 
